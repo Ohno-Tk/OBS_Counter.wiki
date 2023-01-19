@@ -1,1 +1,1 @@
-* 
+* **[1.0](https://github.com/Ohno-Tk/OBS_Counter/releases/tag/1.0)**
